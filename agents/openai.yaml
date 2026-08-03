@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shotcraft for Seedance"
+  short_description: "Fast, clear prompts for Seedance video"
+  default_prompt: "Use $shotcraft-seedance to turn my video idea into a concise, production-ready Seedance prompt."
